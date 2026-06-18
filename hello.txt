@@ -1,3 +1,4 @@
 Hi my name is shamanth M S
 
 I am learning basic things in git and linux
+now i am learning things related to branching
